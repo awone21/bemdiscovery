@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Univers entrepreneuriat">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4a2210"/>
+      <stop offset="100%" stop-color="#c0522a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="510" cy="130" r="120" fill="#ffffff16"/>
+  <circle cx="60" cy="760" r="160" fill="#ffffff10"/>
+  <g transform="translate(100 260)">
+    <rect x="0" y="150" width="70" height="200" rx="10" fill="#f6e5d4"/>
+    <rect x="90" y="90" width="70" height="260" rx="10" fill="#f0cfac"/>
+    <rect x="180" y="40" width="70" height="310" rx="10" fill="#e7b985"/>
+    <rect x="270" y="0" width="70" height="350" rx="10" fill="#db9d5f"/>
+    <path d="M10 120 L120 60 L220 28 L330 -12" stroke="#fff3df" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <polygon points="330,-12 304,-10 318,10" fill="#fff3df"/>
+  </g>
+</svg>

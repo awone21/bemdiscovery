@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Univers management">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#37142c"/>
+      <stop offset="100%" stop-color="#8b1a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="530" cy="110" r="135" fill="#ffffff18"/>
+  <circle cx="80" cy="760" r="180" fill="#ffffff12"/>
+  <rect x="80" y="190" width="440" height="300" rx="24" fill="#ffffff16" stroke="#ffffff38"/>
+  <ellipse cx="300" cy="430" rx="170" ry="46" fill="#0f0a1450"/>
+  <rect x="165" y="350" width="270" height="16" rx="8" fill="#f0d9ca"/>
+  <g fill="#f6e7de">
+    <circle cx="200" cy="315" r="24"/>
+    <rect x="182" y="338" width="36" height="48" rx="10"/>
+    <circle cx="300" cy="300" r="28"/>
+    <rect x="278" y="328" width="44" height="62" rx="11"/>
+    <circle cx="395" cy="315" r="24"/>
+    <rect x="377" y="338" width="36" height="48" rx="10"/>
+  </g>
+  <path d="M120 250 L190 220 L260 240 L350 180 L450 210" fill="none" stroke="#f6d393" stroke-width="7" stroke-linecap="round"/>
+</svg>

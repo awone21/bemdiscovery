@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BEM Discovery — Trouve ta formation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ══════════════════════════════════════════
+       SCREEN 1 — WELCOME
+  ══════════════════════════════════════════ -->
+  <section id="screen-welcome" class="screen active">
+    <div class="welcome-inner">
+
+      <div class="welcome-logo">
+        <div class="logo-badge">BEM</div>
+        <span class="logo-name">BEM Dakar</span>
+        <span class="logo-sub">École de Management</span>
+      </div>
+
+      <div class="welcome-visual">
+        <img src="assets/Découverte.png" alt="Illustration ambition et leadership" />
+      </div>
+
+      <h1 class="welcome-title">
+        Trouve ta <em>formation</em><br>en 5 minutes
+      </h1>
+
+      <p class="welcome-subtitle">
+        Un test interactif et immersif pour identifier<br>
+        la formation BEM faite pour toi.
+      </p>
+
+      <div class="welcome-stats">
+        <div class="stat-item">
+          <div class="stat-number">16</div>
+          <div class="stat-label">Questions</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">5</div>
+          <div class="stat-label">Minutes</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">6</div>
+          <div class="stat-label">Profils</div>
+        </div>
+      </div>
+
+      <button id="btn-start" class="btn-start">
+        Commencer le test
+        <span class="btn-start-arrow">→</span>
+      </button>
+
+      <p class="welcome-note">Aucune inscription requise · Résultat immédiat</p>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SCREEN 2 — QUIZ
+  ══════════════════════════════════════════ -->
+  <section id="screen-quiz" class="screen">
+
+    <!-- Header fixe avec progression -->
+    <header class="quiz-header">
+      <div class="quiz-logo-small">BEM <span>Discovery</span></div>
+      <div class="progress-container">
+        <div class="progress-meta">
+          <span id="phase-label">Phase 1 — Instinct</span>
+          <span id="question-counter">1 / 16</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill"></div>
+        </div>
+        <p id="progress-energy" class="progress-energy">On démarre fort.</p>
+      </div>
+    </header>
+
+    <!-- Zone de rendu des questions -->
+    <div class="quiz-body">
+      <div id="question-area"></div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SCREEN 3 — LOADING
+  ══════════════════════════════════════════ -->
+  <section id="screen-loading" class="screen">
+    <div class="loading-inner">
+      <img class="loading-visual" src="assets/visual-data.svg" alt="Visualisation de l'analyse en cours" />
+      <div class="loading-spinner"></div>
+      <h2 class="loading-title">Analyse en cours…</h2>
+      <p id="loading-msg">Analyse de tes réponses…</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SCREEN 4 — RESULT
+  ══════════════════════════════════════════ -->
+  <section id="screen-result" class="screen">
+
+    <!-- Héro du profil -->
+    <div class="result-hero">
+      <div class="result-hero-inner">
+        <p class="result-eyebrow">Ton profil BEM Dakar</p>
+        <img id="result-hero-image" class="result-hero-image" src="assets/visual-management.svg" alt="Univers du profil recommandé" />
+        <span id="result-badge"></span>
+        <h2 id="result-name"></h2>
+        <p id="result-tagline"></p>
+      </div>
+    </div>
+
+    <!-- Corps du résultat -->
+    <div class="result-body">
+
+      <!-- Bloc 1 : Métier idéal -->
+      <div class="result-section">
+        <p class="result-section-label">Ton métier idéal</p>
+        <p class="metier-text" id="result-metier"></p>
+      </div>
+
+      <!-- Bloc 2 : Formation recommandée -->
+      <div class="result-section">
+        <p class="result-section-label">Ta formation BEM Dakar</p>
+        <span class="formation-chip" id="result-niveau"></span>
+        <p class="formation-name" id="result-formation"></p>
+        <p class="argument-text" id="result-argument"></p>
+      </div>
+
+      <!-- Bloc 3 : Scores par dimension -->
+      <div class="result-section">
+        <p class="result-section-label">Ton profil de compétences</p>
+        <div id="score-bars"></div>
+      </div>
+
+      <!-- CTA -->
+      <div class="result-section">
+        <p class="result-section-label">Passe à l'action</p>
+        <div class="result-cta">
+          <a href="https://www.bem.sn" target="_blank" class="btn-cta-primary">
+            Découvrir la formation complète
+          </a>
+          <a href="https://www.bem.sn" target="_blank" class="btn-cta-secondary">
+            Télécharger la brochure
+          </a>
+          <a href="https://www.bem.sn" target="_blank" class="btn-cta-secondary">
+            Prendre rendez-vous avec un conseiller
+          </a>
+        </div>
+        <button id="btn-restart">Refaire le test</button>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
